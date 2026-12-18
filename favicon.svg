@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="favElectric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D2FF" />
+      <stop offset="100%" stop-color="#087BFF" />
+    </linearGradient>
+    <linearGradient id="favGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD000" />
+      <stop offset="100%" stop-color="#FFA751" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#030712"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#07152B" stroke="#087BFF" stroke-width="1.5" stroke-opacity="0.6"/>
+  <!-- Stylized R & M -->
+  <path d="M 16 16 L 16 48 L 24 48 L 24 35 L 30 35 L 36 48 L 46 48 L 36 33 C 41 31 44 27 44 23 C 44 18 40 16 32 16 Z M 24 22 L 31 22 C 34 22 36 23 36 25 C 36 27 34 28 31 28 L 24 28 Z" fill="url(#favElectric)"/>
+  <path d="M 28 48 L 37 26 L 44 42 L 50 26 L 50 48 L 45 48 L 45 34 L 40 48 L 35 48 L 31 37 L 31 48 Z" fill="url(#favGold)"/>
+</svg>

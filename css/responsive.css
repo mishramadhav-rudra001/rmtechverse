@@ -1,0 +1,289 @@
+/**
+ * ==============================================================================
+ * RM TECHVERSE - Responsive & Cross-Device Layouts
+ * Breakpoints: 1200px, 992px, 768px, 480px, 360px
+ * ==============================================================================
+ */
+
+/* --- Laptops & Small Desktops (max-width: 1199px) --- */
+@media (max-width: 1199px) {
+  :root {
+    --container-max: 960px;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-stats-bar {
+    justify-content: center;
+  }
+
+  .hero-visual-card {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+/* --- Tablets (max-width: 991px) --- */
+@media (max-width: 991px) {
+  :root {
+    --header-height: 74px;
+  }
+
+  .section {
+    padding: 4.5rem 0;
+  }
+
+  /* Mobile Navigation Drawer */
+  .menu-toggle {
+    display: flex;
+    z-index: 1001;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 320px;
+    max-width: 85vw;
+    height: 100vh;
+    background: rgba(3, 7, 18, 0.98);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-left: 1px solid rgba(8, 123, 255, 0.3);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: calc(var(--header-height) + 2rem) 2rem 2.5rem 2rem;
+    gap: 1.5rem;
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: -15px 0 35px rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-item {
+    width: 100%;
+  }
+
+  .nav-link {
+    font-size: 1.15rem;
+    display: block;
+    width: 100%;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(8, 123, 255, 0.1);
+  }
+
+  .nav-actions .btn {
+    display: none; /* In navbar, will be included inside mobile menu or accessible */
+  }
+
+  .nav-mobile-cta {
+    display: block !important;
+    width: 100%;
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  /* Overlay backdrop when menu is open */
+  .menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease;
+    z-index: 999;
+  }
+
+  .menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* Grids adjustments */
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .mv-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* --- Mobile Phones (max-width: 767px) --- */
+@media (max-width: 767px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  .container {
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .leadership-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero-section {
+    padding: 3rem 0 4rem 0;
+  }
+
+  .hero-headline {
+    font-size: 2.2rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .hero-stats-bar {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .service-card,
+  .why-card,
+  .leader-card,
+  .contact-card,
+  .contact-info-card,
+  .cta-banner {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .scroll-top-btn {
+    bottom: 1.25rem;
+    right: 1.25rem;
+    width: 42px;
+    height: 42px;
+  }
+
+  .accordion-header {
+    padding: 1.1rem 1.2rem;
+  }
+
+  .accordion-question {
+    font-size: 0.98rem;
+  }
+
+  .accordion-body {
+    padding: 0 1.2rem 1.2rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .faq-categories {
+    gap: 0.5rem;
+  }
+
+  .faq-filter-btn {
+    padding: 0.35rem 0.85rem;
+    font-size: 0.78rem;
+  }
+}
+
+/* --- Small Mobile Phones (max-width: 400px) --- */
+@media (max-width: 400px) {
+  .logo-title {
+    font-size: 1.15rem;
+  }
+
+  .logo-graphic {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-headline {
+    font-size: 1.85rem;
+  }
+
+  .btn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* --- High-contrast & Reduced Motion Accessibility --- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

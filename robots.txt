@@ -1,0 +1,10 @@
+# ==============================================================================
+# RM TECHVERSE - Search Engine Robots Configuration
+# https://www.google.com/searchconsole
+# ==============================================================================
+
+User-agent: *
+Allow: /
+
+# Sitemap placeholder (update with your live custom domain upon deployment)
+# Sitemap: https://your-domain.com/sitemap.xml

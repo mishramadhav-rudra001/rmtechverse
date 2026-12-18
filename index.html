@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM TECHVERSE – Code • Create • Innovate | Building a Smarter Digital Future</title>
+  <meta name="description" content="RM TECHVERSE is a technology-driven startup providing innovative digital solutions: Website Development, Custom Software, AI & Machine Learning, Cybersecurity, Cloud, and Technical Support.">
+  <meta name="keywords" content="RM TECHVERSE, technology startup, web development, software engineering, cybersecurity, AI solutions, cloud technologies, IT services">
+  <meta name="author" content="RM TECHVERSE">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RM TECHVERSE – Building a Smarter Digital Future">
+  <meta property="og:description" content="Turning Ideas into Digital Reality. Comprehensive technology and software engineering solutions.">
+  <meta property="og:image" content="assets/images/hero-tech.svg">
+  <meta property="og:site_name" content="RM TECHVERSE">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Background Interactive Cyber Particles Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="page-wrapper">
+
+    <!-- Header Navigation -->
+    <header class="header" id="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="brand-logo" aria-label="RM TECHVERSE Home">
+          <img src="assets/logo/logo-mark.svg" alt="RM Logo" class="logo-graphic" width="44" height="44">
+          <div class="logo-text">
+            <span class="logo-title">RM <span class="tech">TECH</span><span class="verse">VERSE</span></span>
+            <span class="logo-sub">Code • Create • Innovate</span>
+          </div>
+        </a>
+
+        <!-- Desktop & Mobile Navigation Links -->
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links" id="navLinks">
+            <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            <li class="nav-item nav-mobile-cta" style="display: none;">
+              <a href="contact.html" class="btn btn-gold btn-sm w-100">Start Your Project</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-primary btn-sm btn-shimmer">
+            <span>Start Your Project</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <main id="main-content">
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal-init">
+            <div class="badge-tag">
+              <span class="badge-dot"></span>
+              <span>Next-Gen Digital Solutions</span>
+            </div>
+            <div class="hero-tagline">Code • Create • Innovate</div>
+            <h1 class="hero-headline">
+              Building a Smarter <br>
+              <span class="gradient-text-electric">Digital</span> <span class="gradient-text-gold">Future.</span>
+            </h1>
+            <p class="hero-description">
+              We turn innovative ideas into powerful digital solutions. RM TECHVERSE empowers startups, businesses, and enterprises with robust software engineering, scalable cloud infrastructure, and modern AI technologies.
+            </p>
+            <div class="hero-cta-group">
+              <a href="services.html" class="btn btn-primary btn-shimmer">
+                <span>Explore Services</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="contact.html" class="btn btn-gold btn-shimmer">
+                <span>Start Your Project</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="13 17 18 12 13 7"></polyline>
+                  <polyline points="6 17 11 12 6 7"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="hero-stats-bar">
+              <div class="hero-stat-item">
+                <span class="hero-stat-value text-gold">100%</span>
+                <span class="hero-stat-label">Client Focus</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-value text-electric">8+</span>
+                <span class="hero-stat-label">Core Domains</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat-value text-white">24/7</span>
+                <span class="hero-stat-label">Tech Support</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Tech Visual / Interactive Terminal -->
+          <div class="hero-visual-card glow-card reveal-init delay-200">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+              </div>
+              <span class="terminal-title">rm-techverse-core // bash</span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">init rm-techverse --mode=innovate</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-comment">// Turning Ideas into Digital Reality...</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">&gt;</span>
+                <span class="terminal-highlight">[OK] Web &amp; Custom Software Engines: Active</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">&gt;</span>
+                <span class="terminal-highlight">[OK] Cloud &amp; AI Integration: Online</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">&gt;</span>
+                <span class="terminal-highlight">[OK] Cybersecurity Posture: Hardened</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">echo "Code • Create • Innovate"</span>
+              </div>
+              <div class="terminal-status animate-pulse-gold">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+                <span>STATUS: READY TO DEPLOY YOUR NEXT BIG IDEA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Company Introduction Section -->
+      <section class="section" id="about-intro">
+        <div class="container">
+          <div class="section-title-wrap reveal-init">
+            <div class="badge-tag gold">
+              <span class="badge-dot"></span>
+              <span>About RM TECHVERSE</span>
+            </div>
+            <h2>Turning Ideas into <span class="gradient-text-electric">Digital Reality</span></h2>
+            <p class="section-desc">
+              RM TECHVERSE is a technology-driven startup providing innovative and reliable digital solutions to individuals, startups, and businesses. Our goal is to transform ideas into digital reality and build a smarter, technology-driven future.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <div class="why-card glow-card reveal-init delay-100">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="why-title">Code with Precision</h3>
+              <p class="why-desc">
+                Clean, modular, and maintainable software architecture engineered with modern frontend, backend, and database paradigms.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-200">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+              </div>
+              <h3 class="why-title">Create Experiences</h3>
+              <p class="why-desc">
+                Futuristic, intuitive user interfaces and seamless digital workflows tailored to elevate user engagement and business efficiency.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-300">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <h3 class="why-title">Innovate for Tomorrow</h3>
+              <p class="why-desc">
+                Harnessing AI, cloud infrastructure, and modern security protocols to build systems that scale effortlessly into the future.
+              </p>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 3rem;">
+            <a href="about.html" class="btn btn-outline">
+              <span>Read Our Full Story</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Overview Section -->
+      <section class="section" id="services-overview" style="background: rgba(7, 21, 43, 0.3);">
+        <div class="container">
+          <div class="section-title-wrap reveal-init">
+            <div class="badge-tag">
+              <span class="badge-dot"></span>
+              <span>Our Capabilities</span>
+            </div>
+            <h2>Comprehensive <span class="gradient-text-gold">Tech Solutions</span></h2>
+            <p class="section-desc">
+              From web platforms and enterprise software to intelligent AI pipelines and robust cybersecurity, we deliver end-to-end digital mastery.
+            </p>
+          </div>
+
+          <!-- Featured 4 Core Services Grid on Home Page -->
+          <div class="grid-2">
+            <!-- Service 1 -->
+            <div class="service-card glow-card reveal-init delay-100">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h3 class="service-title">Website Development</h3>
+              <p class="service-desc">
+                High-performance, responsive, and futuristic websites crafted with modern web standards, sleek animations, and seamless user experiences.
+              </p>
+              <ul class="service-meta-list">
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Responsive across mobile, tablet, and ultra-wide screens</span>
+                </li>
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Optimized for fast load speeds and technical SEO</span>
+                </li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-badge">Core Service</span>
+                <a href="contact.html?service=website-development" class="service-enquire-btn">
+                  <span>Enquire Now</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card glow-card reveal-init delay-200">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+              </div>
+              <h3 class="service-title">Custom Software Development</h3>
+              <p class="service-desc">
+                Bespoke enterprise applications and digital workflow automation engineered to streamline operations and scale with your business goals.
+              </p>
+              <ul class="service-meta-list">
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Tailored architecture aligned to exact business workflows</span>
+                </li>
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Robust API integration and data layer management</span>
+                </li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-badge">Enterprise Grade</span>
+                <a href="contact.html?service=custom-software" class="service-enquire-btn">
+                  <span>Enquire Now</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card glow-card reveal-init delay-300">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">Cybersecurity Solutions</h3>
+              <p class="service-desc">
+                Multi-layered digital protection, vulnerability assessments, secure coding audits, and active security hardening for peace of mind.
+              </p>
+              <ul class="service-meta-list">
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Threat vulnerability identification and mitigation</span>
+                </li>
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Data confidentiality and safe credential handling</span>
+                </li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-badge">High Security</span>
+                <a href="contact.html?service=cybersecurity" class="service-enquire-btn">
+                  <span>Enquire Now</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card glow-card reveal-init delay-400">
+              <div class="service-icon-box">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <h3 class="service-title">AI &amp; Machine Learning</h3>
+              <p class="service-desc">
+                Intelligent automation, smart data analytics, conversational agents, and machine learning pipelines integrated into production workflows.
+              </p>
+              <ul class="service-meta-list">
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Intelligent automation to reduce repetitive operational tasks</span>
+                </li>
+                <li class="service-meta-item">
+                  <svg class="service-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Custom LLM and intelligent API orchestration</span>
+                </li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-badge">Futuristic</span>
+                <a href="contact.html?service=ai-development" class="service-enquire-btn">
+                  <span>Enquire Now</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 3.5rem;">
+            <a href="services.html" class="btn btn-gold btn-shimmer">
+              <span>View All 8 Services</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us Section -->
+      <section class="section" id="why-choose-us">
+        <div class="container">
+          <div class="section-title-wrap reveal-init">
+            <div class="badge-tag gold">
+              <span class="badge-dot"></span>
+              <span>Our Edge</span>
+            </div>
+            <h2>Why Choose <span class="gradient-text-electric">RM TECHVERSE</span></h2>
+            <p class="section-desc">
+              We merge cutting-edge technology with pragmatic execution, providing transparent, reliable, and forward-looking digital solutions.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <div class="why-card glow-card reveal-init delay-100">
+              <div class="why-number">01</div>
+              <h3 class="why-title">Innovation-Driven</h3>
+              <p class="why-desc">
+                We stay ahead of technological curves, adopting modern frameworks, scalable patterns, and AI tools to deliver superior results.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-200">
+              <div class="why-number">02</div>
+              <h3 class="why-title">Security-First Mindset</h3>
+              <p class="why-desc">
+                Every line of code and infrastructure component is crafted with stringent security practices to protect your data and intellectual assets.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-300">
+              <div class="why-number">03</div>
+              <h3 class="why-title">Scalable Architecture</h3>
+              <p class="why-desc">
+                Solutions engineered to grow effortlessly from day-one prototypes to high-traffic, multi-tenant enterprise platforms.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-100">
+              <div class="why-number">04</div>
+              <h3 class="why-title">Transparent Process</h3>
+              <p class="why-desc">
+                Clear milestones, straightforward communication, realistic timelines, and no hidden surprises throughout the project lifecycle.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-200">
+              <div class="why-number">05</div>
+              <h3 class="why-title">Dedicated Support</h3>
+              <p class="why-desc">
+                Reliable technical maintenance and ongoing operational guidance to ensure your systems remain fast, secure, and always accessible.
+              </p>
+            </div>
+
+            <div class="why-card glow-card reveal-init delay-300">
+              <div class="why-number">06</div>
+              <h3 class="why-title">End-to-End Solutions</h3>
+              <p class="why-desc">
+                From initial concept and architectural design to full implementation, deployment, and servicing — we handle the entire digital stack.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Leadership Introduction Section -->
+      <section class="section" id="leadership" style="background: rgba(7, 21, 43, 0.35);">
+        <div class="container">
+          <div class="section-title-wrap reveal-init">
+            <div class="badge-tag">
+              <span class="badge-dot"></span>
+              <span>Visionary Leadership</span>
+            </div>
+            <h2>The Minds Behind <span class="gradient-text-gold">RM TECHVERSE</span></h2>
+            <p class="section-desc">
+              Guided by a passionate commitment to technological excellence, our leadership team directs RM TECHVERSE toward building a smarter, tech-driven future.
+            </p>
+          </div>
+
+          <div class="leadership-grid">
+            <!-- Madhav Mishra -->
+            <div class="leader-card glow-card reveal-init delay-100">
+              <div class="leader-avatar-wrap">
+                <div class="leader-avatar-circle">
+                  <img src="assets/images/leader-madhav.jpg" alt="Madhav Mishra - Co-Founder" class="leader-avatar-img">
+                </div>
+                <div class="leader-status-ring"></div>
+              </div>
+              <h3 class="leader-name">Madhav Mishra</h3>
+              <div class="leader-role">Co-Founder</div>
+              <p class="leader-bio">
+                Spearheading strategic execution, technology innovation, and business operations to deliver transformative digital solutions across global industries.
+              </p>
+              <div class="leader-social-row" id="leader-madhav-social">
+                <!-- Dynamically populated or hidden based on config.js -->
+              </div>
+            </div>
+
+            <!-- Rishav Pathak -->
+            <div class="leader-card glow-card reveal-init delay-200">
+              <div class="leader-avatar-wrap">
+                <div class="leader-avatar-circle">
+                  <img src="assets/images/leader-rishav.jpeg" alt="Rishav Pathak - Founder" class="leader-avatar-img">
+                </div>
+                <div class="leader-status-ring"></div>
+              </div>
+              <h3 class="leader-name">Rishav Pathak</h3>
+              <div class="leader-role">Founder</div>
+              <p class="leader-bio">
+                Driving the foundational vision, technical architecture, and creative engineering culture at RM TECHVERSE to turn disruptive concepts into market reality.
+              </p>
+              <div class="leader-social-row" id="leader-rishav-social">
+                <!-- Dynamically populated or hidden based on config.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Call to Action Banner -->
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-banner reveal-init">
+            <div class="badge-tag gold" style="margin-bottom: 1.5rem;">
+              <span class="badge-dot"></span>
+              <span>Let's Build Together</span>
+            </div>
+            <h2 class="cta-title">Ready to Transform Your <span class="gradient-text-electric">Ideas</span> into <span class="gradient-text-gold">Reality</span>?</h2>
+            <p class="cta-desc">
+              Connect with our technology specialists to discuss your web application, custom software, cloud migration, or AI solution today.
+            </p>
+            <div class="cta-actions">
+              <a href="contact.html" class="btn btn-gold btn-shimmer">
+                <span>Start Your Project</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="services.html" class="btn btn-outline">
+                <span>Explore All Services</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Global Professional Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <!-- Col 1: Brand Info -->
+          <div class="footer-brand">
+            <a href="index.html" class="brand-logo" aria-label="RM TECHVERSE">
+              <img src="assets/logo/logo-mark.svg" alt="RM Logo" class="logo-graphic" width="38" height="38">
+              <div class="logo-text">
+                <span class="logo-title" style="font-size: 1.2rem;">RM <span class="tech">TECH</span><span class="verse">VERSE</span></span>
+              </div>
+            </a>
+            <p class="footer-brand-statement">
+              Turning Ideas into Digital Reality. Building reliable, high-performance software and digital solutions for the future.
+            </p>
+            <div class="footer-statement-highlight">
+              RM TECHVERSE – Building a Tech-Driven World.
+            </div>
+            <!-- Social Media container (hidden automatically if links are unconfigured) -->
+            <ul class="footer-social-list" id="footerSocialList">
+              <!-- Dynamically rendered or hidden by main.js based on config.js -->
+            </ul>
+          </div>
+
+          <!-- Col 2: Navigation Links -->
+          <div>
+            <h4 class="footer-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ</a></li>
+              <li><a href="contact.html" class="footer-link">Contact &amp; Enquiry</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Key Services -->
+          <div>
+            <h4 class="footer-title">Services</h4>
+            <ul class="footer-links">
+              <li><a href="services.html#website-development" class="footer-link">Web Development</a></li>
+              <li><a href="services.html#custom-software" class="footer-link">Custom Software</a></li>
+              <li><a href="services.html#cybersecurity" class="footer-link">Cybersecurity</a></li>
+              <li><a href="services.html#ai-development" class="footer-link">AI &amp; Machine Learning</a></li>
+              <li><a href="services.html#cloud-technologies" class="footer-link">Cloud Technologies</a></li>
+              <li><a href="services.html#technical-support" class="footer-link">Technical Support</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 4: Contact & Touchpoints -->
+          <div>
+            <h4 class="footer-title">Contact</h4>
+            <ul class="footer-contact-list">
+              <li class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <div>
+                  <div style="font-size: 0.78rem; color: var(--color-gray-muted); text-transform: uppercase;">Official Email</div>
+                  <a href="mailto:rmtechverse@gmail.com" class="text-white">rmtechverse@gmail.com</a>
+                </div>
+              </li>
+              <!-- Phone & WhatsApp containers (hidden if not configured) -->
+              <li class="footer-contact-item" id="footerPhoneItem" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <div>
+                  <div style="font-size: 0.78rem; color: var(--color-gray-muted); text-transform: uppercase;">Phone</div>
+                  <a href="#" id="footerPhoneLink" class="text-white"></a>
+                </div>
+              </li>
+              <li class="footer-contact-item" id="footerWhatsappItem" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <div>
+                  <div style="font-size: 0.78rem; color: var(--color-gray-muted); text-transform: uppercase;">WhatsApp</div>
+                  <a href="#" id="footerWhatsappLink" class="text-white"></a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>
+            &copy; 2026 <span class="footer-bottom-brand">RM TECHVERSE</span>. All rights reserved. Code • Create • Innovate.
+          </div>
+          <div style="color: var(--color-gold); font-size: 0.85rem;">
+            Turning Ideas into Digital Reality.
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Floating Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+      <svg class="scroll-top-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+  </div>
+
+  <!-- JavaScript Configuration & Logic -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

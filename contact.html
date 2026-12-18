@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Project Enquiry – RM TECHVERSE</title>
+  <meta name="description" content="Get in touch with RM TECHVERSE. Submit your project requirements for Web Development, Custom Software, AI, Cybersecurity, and Cloud Solutions.">
+  <meta name="keywords" content="contact RM TECHVERSE, project enquiry, hire web developers, software quotation, IT consultation">
+  <meta name="author" content="RM TECHVERSE">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact RM TECHVERSE – Start Your Project">
+  <meta property="og:description" content="Submit your project details and get a tailored consultation from our technology architects.">
+  <meta property="og:image" content="assets/images/hero-tech.svg">
+  <meta property="og:site_name" content="RM TECHVERSE">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- EmailJS Official Browser SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="page-wrapper">
+
+    <!-- Header Navigation -->
+    <header class="header" id="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="brand-logo" aria-label="RM TECHVERSE Home">
+          <img src="assets/logo/logo-mark.svg" alt="RM Logo" class="logo-graphic" width="44" height="44">
+          <div class="logo-text">
+            <span class="logo-title">RM <span class="tech">TECH</span><span class="verse">VERSE</span></span>
+            <span class="logo-sub">Code • Create • Innovate</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation">
+          <ul class="nav-links" id="navLinks">
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+            <li class="nav-item nav-mobile-cta" style="display: none;">
+              <a href="contact.html" class="btn btn-gold btn-sm w-100">Start Your Project</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-primary btn-sm btn-shimmer">
+            <span>Start Your Project</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <main id="main-content">
+
+      <!-- Page Hero Banner -->
+      <section class="page-hero">
+        <div class="container">
+          <div class="badge-tag gold">
+            <span class="badge-dot"></span>
+            <span>Let's Engineer Solutions</span>
+          </div>
+          <h1 class="page-hero-title">
+            Contact &amp; <span class="gradient-text-electric">Project</span> <span class="gradient-text-gold">Enquiry</span>
+          </h1>
+          <p class="page-hero-subtitle">
+            Have a project in mind, an existing system to upgrade, or a technical inquiry? Send us your brief and let's turn your ideas into digital reality.
+          </p>
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a>
+            <span class="breadcrumbs-sep">/</span>
+            <span class="text-white">Contact &amp; Enquiry</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Main Content Section -->
+      <section class="section">
+        <div class="container">
+
+          <div class="contact-grid">
+
+            <!-- Enquiry Form Column -->
+            <div class="contact-card glow-card reveal-init">
+              <div style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Project <span class="gradient-text-electric">Enquiry Form</span></h2>
+                <p style="font-size: 0.95rem; color: var(--color-gray-light);">
+                  Please complete the details below. Our technical team reviews every submission and responds promptly.
+                </p>
+              </div>
+
+              <!-- Integration Status Alert (Shown when EmailJS keys are still default placeholders) -->
+              <div id="emailjs-status-alert" class="notice-box" style="margin-bottom: 1.8rem; display: none;">
+                <strong>Developer Configuration Notice:</strong>
+                <span id="emailjs-status-msg">
+                  EmailJS integration is active in test mode. Live email delivery will initiate once your <code>EMAILJS_PUBLIC_KEY</code>, <code>EMAILJS_SERVICE_ID</code>, and <code>EMAILJS_TEMPLATE_ID</code> are configured in <code>js/config.js</code>.
+                </span>
+              </div>
+
+              <!-- Feedback Messages -->
+              <div id="formFeedback" class="form-feedback" role="alert">
+                <svg id="feedbackIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="flex-shrink: 0; margin-top: 1px;"></svg>
+                <div id="feedbackText"></div>
+              </div>
+
+              <!-- Enquiry Form -->
+              <form id="enquiryForm" novalidate style="margin-top: 1.5rem;">
+
+                <!-- Honeypot anti-spam field -->
+                <div class="honey-pot" aria-hidden="true">
+                  <label for="website_hp">Leave this field blank</label>
+                  <input type="text" id="website_hp" name="website_hp" autocomplete="off" tabindex="-1">
+                </div>
+
+                <!-- Row 1: Full Name & Email -->
+                <div class="grid-2" style="gap: 1.25rem;">
+                  <div class="form-group">
+                    <label for="fullName" class="form-label">Full Name <span class="required">*</span></label>
+                    <input type="text" id="fullName" name="user_name" class="form-control" placeholder="e.g. Alex Johnson" required autocomplete="name">
+                    <span class="form-error" id="fullNameError"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email" class="form-label">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="user_email" class="form-control" placeholder="e.g. alex@example.com" required autocomplete="email">
+                    <span class="form-error" id="emailError"></span>
+                  </div>
+                </div>
+
+                <!-- Row 2: Phone & Company -->
+                <div class="grid-2" style="gap: 1.25rem;">
+                  <div class="form-group">
+                    <label for="phone" class="form-label">Phone Number <span class="optional">(Optional)</span></label>
+                    <input type="tel" id="phone" name="user_phone" class="form-control" placeholder="e.g. +91 9876543210" autocomplete="tel">
+                    <span class="form-error" id="phoneError"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="company" class="form-label">Company / Startup Name <span class="optional">(Optional)</span></label>
+                    <input type="text" id="company" name="user_company" class="form-control" placeholder="e.g. Acme Innovations" autocomplete="organization">
+                    <span class="form-error" id="companyError"></span>
+                  </div>
+                </div>
+
+                <!-- Row 3: Required Service & Project Budget -->
+                <div class="grid-2" style="gap: 1.25rem;">
+                  <div class="form-group">
+                    <label for="serviceSelect" class="form-label">Required Service <span class="required">*</span></label>
+                    <select id="serviceSelect" name="user_service" class="form-control" required>
+                      <option value="" disabled selected>Select a Service...</option>
+                      <option value="Website Development">Website Development</option>
+                      <option value="Custom Software Development">Custom Software Development</option>
+                      <option value="Software Servicing &amp; Maintenance">Software Servicing &amp; Maintenance</option>
+                      <option value="Cybersecurity Solutions">Cybersecurity Solutions</option>
+                      <option value="AI &amp; Machine Learning Development">AI &amp; Machine Learning Development</option>
+                      <option value="Cloud Technologies">Cloud Technologies</option>
+                      <option value="Technical Support">Technical Support</option>
+                      <option value="Coding &amp; Technology Education">Coding &amp; Technology Education</option>
+                      <option value="Other / Comprehensive Solution">Other / Custom Enterprise Requirement</option>
+                    </select>
+                    <span class="form-error" id="serviceError"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="budgetSelect" class="form-label">Estimated Budget <span class="optional">(Optional)</span></label>
+                    <select id="budgetSelect" name="user_budget" class="form-control">
+                      <option value="Flexible / To be discussed">Flexible / To be discussed</option>
+                      <option value="Under $1,000 / ₹25,000 - ₹80,000">Under $1,000 / Starter Scope</option>
+                      <option value="$1,000 - $3,000 / Growth Scale">$1,000 - $3,000 / Growth Scale</option>
+                      <option value="$3,000 - $10,000 / High Performance">$3,000 - $10,000 / High Performance</option>
+                      <option value="$10,000+ / Enterprise Tier">$10,000+ / Enterprise Tier</option>
+                    </select>
+                    <span class="form-error" id="budgetError"></span>
+                  </div>
+                </div>
+
+                <!-- Row 4: Preferred Contact Method -->
+                <div class="form-group">
+                  <label for="contactMethod" class="form-label">Preferred Contact Method <span class="required">*</span></label>
+                  <select id="contactMethod" name="user_contact_method" class="form-control" required>
+                    <option value="Email" selected>Email</option>
+                    <option value="Phone Call">Phone Call</option>
+                    <option value="WhatsApp">WhatsApp</option>
+                  </select>
+                  <span class="form-error" id="contactMethodError"></span>
+                </div>
+
+                <!-- Row 5: Project Description -->
+                <div class="form-group">
+                  <label for="projectDesc" class="form-label">Project Description &amp; Requirements <span class="required">*</span></label>
+                  <textarea id="projectDesc" name="user_message" class="form-control" placeholder="Describe your project goals, technical expectations, timeline, or current challenges..." rows="5" required></textarea>
+                  <span class="form-error" id="descError"></span>
+                </div>
+
+                <!-- Submit Button -->
+                <div style="margin-top: 2rem;">
+                  <button type="submit" id="submitBtn" class="btn btn-primary btn-shimmer" style="width: 100%; padding: 1.1rem;">
+                    <span class="spinner-loader" id="submitSpinner"></span>
+                    <span class="btn-text" id="submitBtnText">Submit Project Enquiry</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                  </button>
+                </div>
+
+                <div style="margin-top: 1rem; text-align: center; font-size: 0.82rem; color: var(--color-gray-muted);">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline; vertical-align: middle; margin-right: 4px;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  Your information is encrypted &amp; sent directly to <strong>rmtechverse@gmail.com</strong>.
+                </div>
+
+              </form>
+            </div>
+
+            <!-- Contact Information Sidebar -->
+            <div class="contact-sidebar">
+
+              <!-- Contact Channel Card -->
+              <div class="contact-info-card glow-card reveal-init delay-100">
+                <h3 style="font-size: 1.3rem; margin-bottom: 1.5rem; color: var(--color-white);">Direct Channels</h3>
+
+                <!-- Email Channel (Always Active) -->
+                <div class="info-item">
+                  <div class="info-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div class="info-details">
+                    <h4>Official Email</h4>
+                    <p>Direct all business, partnership, and tech enquiries to:</p>
+                    <a href="mailto:rmtechverse@gmail.com" class="text-electric" style="font-weight: 600;">rmtechverse@gmail.com</a>
+                  </div>
+                </div>
+
+                <!-- Phone Channel (Conditionally rendered when configured) -->
+                <div class="info-item" id="sidebarPhoneItem" style="display: none;">
+                  <div class="info-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div class="info-details">
+                    <h4>Voice Calling</h4>
+                    <p>Phone consultations by appointment:</p>
+                    <a href="#" id="sidebarPhoneLink" class="text-gold" style="font-weight: 600;"></a>
+                  </div>
+                </div>
+
+                <!-- WhatsApp Channel (Conditionally rendered when configured) -->
+                <div class="info-item" id="sidebarWhatsappItem" style="display: none;">
+                  <div class="info-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                  </div>
+                  <div class="info-details">
+                    <h4>Instant WhatsApp</h4>
+                    <p>Fast chat &amp; quick clarifications:</p>
+                    <a href="#" id="sidebarWhatsappLink" class="text-electric" target="_blank" rel="noopener noreferrer" style="font-weight: 600;">Chat on WhatsApp</a>
+                  </div>
+                </div>
+
+                <!-- Working Hours -->
+                <div class="info-item">
+                  <div class="info-icon-box">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <div class="info-details">
+                    <h4>Operations Window</h4>
+                    <p>Monday – Saturday: 9:00 AM – 7:00 PM (IST)</p>
+                    <p style="font-size: 0.8rem; color: var(--color-gray-muted);">Priority technical emergencies supported 24/7 for SLA clients.</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Brand Statement Card -->
+              <div class="contact-info-card glow-card reveal-init delay-200">
+                <div class="badge-tag gold" style="margin-bottom: 0.8rem;">
+                  <span class="badge-dot"></span>
+                  <span>Brand Commitment</span>
+                </div>
+                <h4 style="font-size: 1.15rem; color: var(--color-white); margin-bottom: 0.6rem;">
+                  Turning Ideas into Digital Reality
+                </h4>
+                <p style="font-size: 0.88rem; color: var(--color-gray-light); line-height: 1.6; margin-bottom: 1.2rem;">
+                  Every project at RM TECHVERSE begins with thorough listening, rigorous architectural planning, and transparent milestone tracking.
+                </p>
+                <div style="font-size: 0.84rem; color: var(--color-gold); font-weight: 600;">
+                  RM TECHVERSE – Building a Tech-Driven World.
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="index.html" class="brand-logo" aria-label="RM TECHVERSE">
+              <img src="assets/logo/logo-mark.svg" alt="RM Logo" class="logo-graphic" width="38" height="38">
+              <div class="logo-text">
+                <span class="logo-title" style="font-size: 1.2rem;">RM <span class="tech">TECH</span><span class="verse">VERSE</span></span>
+              </div>
+            </a>
+            <p class="footer-brand-statement">
+              Turning Ideas into Digital Reality. Building reliable, high-performance software and digital solutions for the future.
+            </p>
+            <div class="footer-statement-highlight">
+              RM TECHVERSE – Building a Tech-Driven World.
+            </div>
+            <ul class="footer-social-list" id="footerSocialList"></ul>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="faq.html" class="footer-link">FAQ</a></li>
+              <li><a href="contact.html" class="footer-link">Contact &amp; Enquiry</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Services</h4>
+            <ul class="footer-links">
+              <li><a href="services.html#website-development" class="footer-link">Web Development</a></li>
+              <li><a href="services.html#custom-software" class="footer-link">Custom Software</a></li>
+              <li><a href="services.html#cybersecurity" class="footer-link">Cybersecurity</a></li>
+              <li><a href="services.html#ai-development" class="footer-link">AI &amp; Machine Learning</a></li>
+              <li><a href="services.html#cloud-technologies" class="footer-link">Cloud Technologies</a></li>
+              <li><a href="services.html#technical-support" class="footer-link">Technical Support</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Contact</h4>
+            <ul class="footer-contact-list">
+              <li class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <div>
+                  <div style="font-size: 0.78rem; color: var(--color-gray-muted); text-transform: uppercase;">Official Email</div>
+                  <a href="mailto:rmtechverse@gmail.com" class="text-white">rmtechverse@gmail.com</a>
+                </div>
+              </li>
+              <li class="footer-contact-item" id="footerPhoneItem" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <div>
+                  <div style="font-size: 0.78rem; color: var(--color-gray-muted); text-transform: uppercase;">Phone</div>
+                  <a href="#" id="footerPhoneLink" class="text-white"></a>
+                </div>
+              </li>
+              <li class="footer-contact-item" id="footerWhatsappItem" style="display: none;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                <div>
+                  <div style="font-size: 0.78rem; color: var(--color-gray-muted); text-transform: uppercase;">WhatsApp</div>
+                  <a href="#" id="footerWhatsappLink" class="text-white"></a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>
+            &copy; 2026 <span class="footer-bottom-brand">RM TECHVERSE</span>. All rights reserved. Code • Create • Innovate.
+          </div>
+          <div style="color: var(--color-gold); font-size: 0.85rem;">
+            Turning Ideas into Digital Reality.
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Floating Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">
+      <svg class="scroll-top-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
